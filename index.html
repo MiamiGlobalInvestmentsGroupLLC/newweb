@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Miami Global Investments Group — Travel & Real Estate</title>
+  <meta name="description" content="Miami Global Investments Group — Premium travel packages and Miami luxury real estate advisory." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="nav">
+      <img class="logo" src="/assets/mgi-logo.svg" alt="MGI logo" />
+      <nav>
+        <a href="#travel">Travel</a>
+        <a href="#realestate">Real Estate</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: clearer palm image + overlay for readable text -->
+  <section class="hero">
+    <img class="hero-img smart-img" alt="Miami palm trees by the beach at golden hour"
+         data-sources='[
+           "/assets/hero-miami@2x.jpg",
+           "https://source.unsplash.com/2560x1200/?miami,palm,beach",
+           "https://source.unsplash.com/2560x1200/?miami,skyline"
+         ]' />
+    <div class="hero-overlay">
+      <h1>Miami Experiences & Investments</h1>
+      <p>South Beach • Brickell • Downtown • Luxury Resorts</p>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- TRAVEL GALLERY -->
+  <section id="travel" class="container section">
+    <h2>Travel — Miami Only</h2>
+    <p class="muted">Resort pools, South Beach vibes, Ocean Drive hotels — curated stays with agent-only perks.</p>
+    <div class="grid">
+      <figure class="card">
+        <img class="smart-img" alt="South Beach shoreline with clear water"
+             data-sources='[
+               "/assets/travel-southbeach.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,beach",
+               "https://source.unsplash.com/1600x1200/?miami,oceandrive"
+             ]' />
+        <figcaption>South Beach</figcaption>
+      </figure>
+
+      <figure class="card">
+        <img class="smart-img" alt="Ocean Drive art deco hotels at dusk"
+             data-sources='[
+               "/assets/travel-oceandrive.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,art-deco",
+               "https://source.unsplash.com/1600x1200/?miami,hotel"
+             ]' />
+        <figcaption>Ocean Drive</figcaption>
+      </figure>
+
+      <figure class="card">
+        <img class="smart-img" alt="Resort pool in Miami with palm trees"
+             data-sources='[
+               "/assets/travel-resortpool.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,resort,pool",
+               "https://source.unsplash.com/1600x1200/?miami,resort"
+             ]' />
+        <figcaption>Resort Pools</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- REAL ESTATE GALLERY -->
+  <section id="realestate" class="container section">
+    <h2>Real Estate — Miami Only</h2>
+    <p class="muted">Condos, waterfront villas, and penthouses with skyline views. End‑to‑end advisory.</p>
+    <div class="grid">
+      <figure class="card">
+        <img class="smart-img" alt="Brickell bayfront luxury condo tower"
+             data-sources='[
+               "/assets/re-brickell-condo.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,brickell,condo",
+               "https://source.unsplash.com/1600x1200/?miami,condominium"
+             ]' />
+        <figcaption>Brickell Condo</figcaption>
+      </figure>
+
+      <figure class="card">
+        <img class="smart-img" alt="Waterfront villa with private dock in Miami"
+             data-sources='[
+               "/assets/re-waterfront-villa.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,waterfront,villa",
+               "https://source.unsplash.com/1600x1200/?miami,waterfront"
+             ]' />
+        <figcaption>Waterfront Villa</figcaption>
+      </figure>
+
+      <figure class="card">
+        <img class="smart-img" alt="Penthouse overlooking Miami skyline"
+             data-sources='[
+               "/assets/re-penthouse.jpg",
+               "https://source.unsplash.com/1600x1200/?miami,penthouse,skyline",
+               "https://source.unsplash.com/1600x1200/?miami,skyline"
+             ]' />
+        <figcaption>Skyline Penthouse</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="container contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" novalidate>
+      <div class="row">
+        <label>Full Name* <input type="text" name="name" required /></label>
+        <label>Email* <input type="email" name="email" required /></label>
+      </div>
+      <div class="row">
+        <label>Phone <input type="tel" name="phone" /></label>
+        <label>Service
+          <select name="service">
+            <option value="Travel">Travel</option>
+            <option value="Real Estate">Real Estate</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+      </div>
+      <label>Message* <textarea name="message" rows="5" required
+        placeholder="Tell us what you’re looking for (dates/budget for travel, or area/budget/beds for real estate)…"></textarea></label>
+
+      <button class="btn" type="submit" id="submitBtn">Submit</button>
+      <p id="formMsg" class="form-msg" role="status" aria-live="polite"></p>
+      <a id="mailtoFallback" class="hidden" href="#">Open email app instead</a>
+    </form>
+
+    <div class="map">
+      <iframe title="MGI Miami" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=2125+Biscayne+Blvd,+Ste+204,+Miami+FL&output=embed"></iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot">
+      <p>© <span id="y"></span> Miami Global Investments Group LLC — Miami, FL</p>
+      <p><strong>Email:</strong> <a href="mailto:Info@miamiglobalgroup.com">Info@miamiglobalgroup.com</a> •
+         <strong>Phone:</strong> +1 (305) 629-0491</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
